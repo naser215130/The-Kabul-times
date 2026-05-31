@@ -1,0 +1,13 @@
+{
+  "name": "kabul-times",
+  "version": "1.0.0",
+  "description": "The Kabul Times - News Website",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
+
